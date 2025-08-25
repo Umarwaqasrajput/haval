@@ -1,0 +1,21 @@
+import React from 'react'
+
+const page = () => {
+  return (
+    <div><figure className="md:flex bg-slate-100 rounded-xl p-8 md:p-0 dark:bg-slate-800">
+  <img className="w-24 h-24 md:w-48 md:h-auto md:rounded-none rounded-full mx-auto" src="ha3.jpg" alt="" width="384" height="512"/>
+ <img className="w-24 h-24 md:w-48 md:h-auto md:rounded-none rounded-full mx-auto" src="ha2.jpg" alt="" width="384" height="512"/>
+ <img className="w-24 h-24 md:w-48 md:h-auto md:rounded-none rounded-full mx-auto" src="ha5.jpg" alt="" width="384" height="512"/>
+ <img className="w-24 h-24 md:w-48 md:h-auto md:rounded-none rounded-full mx-auto" src="ha9.jpg" alt="" width="384" height="512"/>
+</figure>
+<figure className="md:flex bg-slate-100 rounded-xl p-8 md:p-0 dark:bg-slate-800">
+  <img className="w-24 h-24 md:w-48 md:h-auto md:rounded-none rounded-full mx-auto" src="ha4.jpg" alt="" width="384" height="512"/>
+ <img className="w-24 h-24 md:w-48 md:h-auto md:rounded-none rounded-full mx-auto" src="ha6.jpg" alt="" width="384" height="512"/>
+ <img className="w-24 h-24 md:w-48 md:h-auto md:rounded-none rounded-full mx-auto" src="ha7.jpg" alt="" width="384" height="512"/>
+ <img className="w-24 h-24 md:w-48 md:h-auto md:rounded-none rounded-full mx-auto" src="ha2.jpeg" alt="" width="384" height="512"/>
+ </figure>
+</div>
+  )
+}
+
+export default page
